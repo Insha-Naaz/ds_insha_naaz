@@ -52,4 +52,9 @@ All analysis was performed in Google Colab.
 - matplotlib
 - seaborn
 - os
+## Submission Notes
+- All analysis performed in Google Colab
+- Notebook included with executed outputs
+- Plots saved under outputs/
+- Final report provided as ds_report.pdf
 
